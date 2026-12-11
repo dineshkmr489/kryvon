@@ -1,0 +1,21 @@
+{
+  "name": "Kryvon Technologies & Services",
+  "short_name": "Kryvon",
+  "description": "Manufacturing Software, Computer & IT Infrastructure, Industrial IoT, AI Integrations, On-Premises EHS Safety & Industrial HR Services.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0B192C",
+  "theme_color": "#0B192C",
+  "icons": [
+    {
+      "src": "assets/favicon.png",
+      "sizes": "247x247",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none" role="img" aria-label="ONE-CLICK STATUTORY COMPLI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141326"/>
+      <stop offset="100%" stop-color="#23254A"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <g stroke="#1E3A5F" stroke-width="1" opacity="0.38">
+    <path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960"/>
+    <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540"/>
+  </g>
+  <circle cx="480" cy="273" r="250" fill="url(#gl)"/>
+  
+        <rect x="145" y="108" width="670" height="314" rx="18" fill="#0B192C" stroke="#60A5FA" stroke-width="2"/>
+        <g transform="translate(215,175)">
+          <circle cx="65" cy="52" r="32" fill="#F59E0B"/><path d="M12 146 C12 108 118 108 118 146" fill="#60A5FA"/>
+          <circle cx="215" cy="44" r="36" fill="#60A5FA"/><path d="M155 146 C155 102 275 102 275 146" fill="#F59E0B"/>
+          <circle cx="365" cy="52" r="32" fill="#34D399"/><path d="M312 146 C312 108 418 108 418 146" fill="#60A5FA"/>
+        </g>
+        <rect x="215" y="352" width="530" height="34" rx="10" fill="#132946" stroke="#34D399"/>
+  <rect x="44" y="34" width="210" height="32" rx="16" fill="#071221" fill-opacity="0.82" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="149" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#E2E8F0">Manufacturing HR</text>
+  <rect x="760" y="34" width="156" height="32" rx="16" fill="#071221" fill-opacity="0.82" stroke="#334155" stroke-width="1.2"/>
+  <text x="838" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#34D399">BRIEFING #32</text>
+  <rect x="270" y="472" width="420" height="36" rx="18" fill="#071221" fill-opacity="0.86" stroke="#26456E" stroke-width="1.2"/>
+  <text x="480" y="495" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" letter-spacing="1.2" fill="#FFFFFF">ONE-CLICK STATUTORY COMPLI</text>
+</svg>

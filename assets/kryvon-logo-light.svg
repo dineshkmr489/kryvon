@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" fill="none" role="img" aria-label="Kryvon Logo Light">
+  <defs>
+    <linearGradient id="kryvon-blue-light" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="kryvon-amber-light" x1="34" y1="14" x2="54" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="6" width="52" height="52" rx="12" fill="#162A45" stroke="#2D4A73" stroke-width="1.5"/>
+  <rect x="16" y="16" width="7.5" height="32" rx="2" fill="#FFFFFF"/>
+  <path d="M26 31L39.5 16H48L33.5 32L26 31Z" fill="url(#kryvon-blue-light)"/>
+  <path d="M26 32.5L33.5 31.5L48.5 48H39.5L26 32.5Z" fill="#FFFFFF"/>
+  <rect x="41" y="16" width="7" height="7" rx="1.5" fill="url(#kryvon-amber-light)"/>
+  <text x="68" y="42" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="30" font-weight="700" letter-spacing="2.5" fill="#FFFFFF">KRYVON</text>
+  <rect x="69" y="48" width="28" height="3" rx="1.5" fill="#F59E0B"/>
+  <text x="103" y="52.5" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="#94A3B8">SOFTWARE · IT · HR</text>
+</svg>

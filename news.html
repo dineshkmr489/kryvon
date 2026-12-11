@@ -1,0 +1,225 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Tech, Security &amp; Manufacturing Briefings — Kryvon News</title>
+  <meta
+    name="description"
+    content="50+ daily tech, cybersecurity, post-quantum cryptography (PQC), AI automation, Industrial IoT, EHS safety, and manufacturing IT briefings curated by Kryvon."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0B192C" />
+  <link rel="canonical" href="https://kryvon.in/news.html" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=2" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kryvon.in/news.html" />
+  <meta property="og:title" content="Daily Tech, Security & Manufacturing Briefings — Kryvon" />
+  <meta property="og:description" content="Stay ahead on Post-Quantum Cryptography, AI integrations, Industrial IoT, On-Premises EHS safety, and Rust infrastructure." />
+  <meta property="og:image" content="https://kryvon.in/assets/hero-manufacturing.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Kryvon Daily Tech, Security & Manufacturing Briefings",
+    "url": "https://kryvon.in/news.html",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Kryvon Technologies & Services",
+      "url": "https://kryvon.in/"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand-link" aria-label="Kryvon Home">
+        <img src="assets/kryvon-logo-nav.png" alt="Kryvon" class="brand-logo-img" />
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="news.html" class="active">News</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="clients.html" class="btn btn--outline btn--sm">Client Work</a>
+        <a href="contact.html" class="btn btn--primary btn--sm">Free Plant Audit</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Daily Briefings</span></div>
+        <div class="eyebrow eyebrow--dark" style="margin-bottom: 12px;">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Daily Tech, Security &amp; Manufacturing Radar · 50 Briefings
+        </div>
+        <h1 class="section-title">Daily Info &amp; Industry Briefings.</h1>
+        <p class="section-subtitle">
+          Concise, practical advisories for manufacturing leaders and plant IT teams—covering
+          Post-Quantum Cryptography (PQC), AI automation, Industrial IoT, On-Premises EHS safety,
+          Rust infrastructure, and HR compliance.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <!-- Search & Category Controls -->
+        <div class="news-controls">
+          <div class="news-search-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+            </svg>
+            <input
+              type="search"
+              id="newsSearch"
+              class="news-search-input"
+              placeholder="Search 50 briefings (e.g., RSA, post-quantum, AI, IoT, EHS, Rust, AWS)..."
+              aria-label="Search daily briefings"
+            />
+          </div>
+          <div class="news-count-badge" id="newsCountBadge">Showing 50 briefings</div>
+        </div>
+
+        <div class="filter-bar" id="newsCategoryBar" role="tablist" aria-label="Filter briefings by topic">
+          <button type="button" class="filter-btn active" data-news-cat="all">All (50)</button>
+          <button type="button" class="filter-btn" data-news-cat="Cybersecurity & PQC">Cybersecurity &amp; PQC</button>
+          <button type="button" class="filter-btn" data-news-cat="AI & Automation">AI &amp; Automation</button>
+          <button type="button" class="filter-btn" data-news-cat="Industrial IoT">Industrial IoT</button>
+          <button type="button" class="filter-btn" data-news-cat="EHS & Safety">EHS &amp; Safety</button>
+          <button type="button" class="filter-btn" data-news-cat="Cloud & On-Prem">Cloud &amp; On-Prem</button>
+          <button type="button" class="filter-btn" data-news-cat="Manufacturing HR">Manufacturing HR</button>
+        </div>
+
+        <!-- News Cards Grid -->
+        <div class="news-grid" id="newsGrid"></div>
+
+        <!-- Pagination -->
+        <div class="news-pagination" id="newsPagination" aria-label="Briefings pagination"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2>Need Help Implementing Any of These Upgrades?</h2>
+            <p>
+              From Post-Quantum TLS &amp; Rust on-prem servers to AI OCR, Industrial IoT, and
+              EHS platforms—our engineers handle end-to-end execution.
+            </p>
+          </div>
+          <a href="contact.html" class="btn btn--amber">Talk to Kryvon Engineers</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/kryvon-logo-light.svg" alt="Kryvon" class="footer__logo" />
+          <p class="footer__desc">Powering manufacturing companies with practical software, reliable shop-floor IT, Industrial IoT, AI integrations, EHS systems, and HR services.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <ul class="footer__links">
+            <li><a href="services.html#software">Software &amp; Factory ERP</a></li>
+            <li><a href="services.html#it">Shop-Floor IT &amp; Hardware AMC</a></li>
+            <li><a href="services.html#iot">Industrial IoT &amp; Telemetry</a></li>
+            <li><a href="services.html#ai">AI Integrations &amp; Automation</a></li>
+            <li><a href="services.html#ehs">EHS &amp; Plant Safety Systems</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__links">
+            <li><a href="clients.html">Clients &amp; Case Studies</a></li>
+            <li><a href="news.html">Daily Tech &amp; Industry News</a></li>
+            <li><a href="about.html">About Us &amp; Brand Kit</a></li>
+            <li><a href="privacy-policy.html">Privacy &amp; Cookie Policy</a></li>
+            <li><a href="admin.html">Admin Login</a></li>
+            <li><button type="button" class="footer-link-btn" id="openCookiePrefsFooter">Cookie Settings</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Deployment &amp; Contact</h4>
+          <ul class="footer__links">
+            <li>On-Premises · AWS · Azure · GCP</li>
+            <li>hello@kryvon.in</li>
+            <li>Mon–Sat · 9:00 AM – 7:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="currentYear"></span> Kryvon Technologies &amp; Services. All rights reserved.</span>
+        <span>Built for Manufacturing · Making Work Easy</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full Briefing Reader Modal -->
+  <div class="modal-backdrop" id="newsModal" role="dialog" aria-modal="true" aria-label="Full Briefing Reader">
+    <div class="modal" style="max-width: 680px;">
+      <button type="button" class="modal__close" id="newsModalClose" aria-label="Close briefing">×</button>
+      <div id="newsModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Cookie Consent Banner & Modal -->
+  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookie consent">
+    <div class="container cookie-banner__inner">
+      <div class="cookie-banner__text"><strong>We use cookies</strong> to keep the Kryvon site secure and remember your preferences. Read our <a href="privacy-policy.html">Privacy &amp; Cookie Policy</a>.</div>
+      <div class="cookie-banner__actions">
+        <button type="button" class="btn btn--ghost-light btn--sm" id="cookieEssentialBtn">Essential Only</button>
+        <button type="button" class="btn btn--ghost-light btn--sm" id="cookieCustomizeBtn">Customize</button>
+        <button type="button" class="btn btn--amber btn--sm" id="cookieAcceptAllBtn">Accept All</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="cookieModal" role="dialog" aria-modal="true" aria-label="Cookie Preferences">
+    <div class="modal">
+      <button type="button" class="modal__close" id="cookieModalClose" aria-label="Close cookie preferences">×</button>
+      <h3 class="section-title" style="font-size: 1.45rem; margin-bottom: 8px;">Cookie Preferences</h3>
+      <p style="font-size: 0.9rem; color: var(--slate-600); margin-bottom: 20px;">Choose which cookies Kryvon may store in your browser.</p>
+      <div class="cookie-pref-list">
+        <label class="cookie-pref-row"><div><strong>Essential Cookies</strong><span>Required for core navigation and consent tracking.</span></div><input type="checkbox" checked disabled /></label>
+        <label class="cookie-pref-row"><div><strong>Functional Cookies</strong><span>Remembers your selected portfolio filters and preferences.</span></div><input type="checkbox" id="prefFunctional" checked /></label>
+        <label class="cookie-pref-row"><div><strong>Analytics Cookies</strong><span>Helps us understand which solutions visitors explore most.</span></div><input type="checkbox" id="prefAnalytics" /></label>
+      </div>
+      <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 22px;">
+        <button type="button" class="btn btn--outline btn--sm" id="saveCookiePrefsBtn">Save Preferences</button>
+        <button type="button" class="btn btn--primary btn--sm" id="acceptAllModalBtn">Accept All</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="news-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

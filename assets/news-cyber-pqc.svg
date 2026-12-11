@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none" role="img" aria-label="Post-Quantum Cryptography and Industrial Cybersecurity">
+  <defs>
+    <linearGradient id="pqc-bg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071221"/>
+      <stop offset="55%" stop-color="#0B192C"/>
+      <stop offset="100%" stop-color="#132946"/>
+    </linearGradient>
+    <linearGradient id="pqc-shield" x1="480" y1="110" x2="480" y2="415" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <radialGradient id="pqc-glow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#pqc-bg)"/>
+
+  <!-- Quantum lattice mesh background -->
+  <g stroke="#1E3A5F" stroke-width="1" opacity="0.5">
+    <path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960"/>
+    <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540"/>
+  </g>
+  <circle cx="480" cy="270" r="240" fill="url(#pqc-glow)"/>
+
+  <!-- Lattice nodes left & right -->
+  <g stroke="#3B82F6" stroke-width="1.5" opacity="0.45">
+    <line x1="150" y1="160" x2="260" y2="210"/>
+    <line x1="260" y1="210" x2="180" y2="330"/>
+    <line x1="260" y1="210" x2="365" y2="255"/>
+    <line x1="180" y1="330" x2="365" y2="295"/>
+    <line x1="810" y1="160" x2="700" y2="210"/>
+    <line x1="700" y1="210" x2="780" y2="330"/>
+    <line x1="700" y1="210" x2="595" y2="255"/>
+    <line x1="780" y1="330" x2="595" y2="295"/>
+  </g>
+  <g fill="#60A5FA">
+    <circle cx="150" cy="160" r="6"/>
+    <circle cx="260" cy="210" r="7"/>
+    <circle cx="180" cy="330" r="6"/>
+    <circle cx="810" cy="160" r="6"/>
+    <circle cx="700" cy="210" r="7"/>
+    <circle cx="780" cy="330" r="6"/>
+  </g>
+  <g fill="#F59E0B">
+    <circle cx="260" cy="210" r="3"/>
+    <circle cx="700" cy="210" r="3"/>
+  </g>
+
+  <!-- Central Post-Quantum Shield -->
+  <path d="M480 105L600 152V264C600 340 548 394 480 425C412 394 360 340 360 264V152L480 105Z" fill="#0F2138" stroke="url(#pqc-shield)" stroke-width="3.5"/>
+  <path d="M480 128L578 166V261C578 325 535 371 480 398C425 371 382 325 382 261V166L480 128Z" fill="#132946" stroke="#2D4A73" stroke-width="1.5"/>
+
+  <!-- Padlock + Lattice Core -->
+  <rect x="444" y="246" width="72" height="58" rx="10" fill="#2563EB"/>
+  <path d="M458 246V224C458 211 468 202 480 202C492 202 502 211 502 224V246" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="480" cy="271" r="7" fill="#FFFFFF"/>
+  <rect x="477" y="275" width="6" height="14" rx="3" fill="#FFFFFF"/>
+
+  <!-- Status Pills -->
+  <rect x="330" y="454" width="138" height="32" rx="16" fill="#132946" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="399" y="475" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#93C5FD">ML-KEM · PQC</text>
+
+  <rect x="492" y="454" width="138" height="32" rx="16" fill="#132946" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="561" y="475" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#FBBF24">ZERO-TRUST</text>
+</svg>

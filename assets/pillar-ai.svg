@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" role="img" aria-label="Kryvon Manufacturing AI Integrations and Predictive Analytics">
+  <defs>
+    <linearGradient id="ai-bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071221"/>
+      <stop offset="60%" stop-color="#0B192C"/>
+      <stop offset="100%" stop-color="#132946"/>
+    </linearGradient>
+    <linearGradient id="ai-wave" x1="120" y1="260" x2="680" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="65%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="ai-glow" x1="400" y1="60" x2="400" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#ai-bg)"/>
+
+  <!-- Subtle technical grid -->
+  <g stroke="#1E3A5F" stroke-width="1" opacity="0.45">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800"/>
+    <path d="M100 0V450M200 0V450M300 0V450M400 0V450M500 0V450M600 0V450M700 0V450"/>
+  </g>
+
+  <circle cx="400" cy="225" r="190" fill="url(#ai-glow)"/>
+
+  <!-- Central AI Dashboard Frame -->
+  <rect x="64" y="48" width="672" height="354" rx="18" fill="#0F2138" stroke="#26456E" stroke-width="1.5"/>
+  <!-- Top Window Bar -->
+  <rect x="64" y="48" width="672" height="42" rx="18" fill="#132946"/>
+  <rect x="64" y="72" width="672" height="18" fill="#132946"/>
+  <circle cx="92" cy="69" r="5" fill="#EF4444"/>
+  <circle cx="110" cy="69" r="5" fill="#F59E0B"/>
+  <circle cx="128" cy="69" r="5" fill="#10B981"/>
+  <rect x="156" y="62" width="170" height="14" rx="7" fill="#1E3A5F"/>
+  <rect x="612" y="61" width="96" height="16" rx="8" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-width="1"/>
+  <circle cx="626" cy="69" r="3.5" fill="#10B981"/>
+
+  <!-- Left Panel: Predictive Telemetry & Anomaly Curve -->
+  <rect x="90" y="112" width="380" height="176" rx="12" fill="#091628" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="110" y="130" width="120" height="10" rx="5" fill="#3B82F6" opacity="0.8"/>
+  <rect x="110" y="148" width="76" height="7" rx="3.5" fill="#475569"/>
+  <!-- Waveform -->
+  <path d="M110 242 C145 236, 165 206, 200 212 C235 218, 260 185, 295 194 C330 203, 355 162, 390 170 C415 176, 430 154, 450 158" stroke="url(#ai-wave)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M110 242 C145 236, 165 206, 200 212 C235 218, 260 185, 295 194 C330 203, 355 162, 390 170 C415 176, 430 154, 450 158 L450 266 L110 266 Z" fill="#2563EB" fill-opacity="0.12"/>
+  <!-- Anomaly marker -->
+  <circle cx="390" cy="170" r="8" fill="#F59E0B" fill-opacity="0.28"/>
+  <circle cx="390" cy="170" r="4" fill="#F59E0B"/>
+  <line x1="390" y1="170" x2="390" y2="266" stroke="#F59E0B" stroke-dasharray="4 4" stroke-width="1.2"/>
+
+  <!-- Right Panel: AI Workflow Nodes (OCR -> ERP -> EHS Alerts) -->
+  <rect x="490" y="112" width="220" height="266" rx="12" fill="#091628" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="510" y="130" width="110" height="10" rx="5" fill="#F59E0B" opacity="0.9"/>
+
+  <!-- Node 1 -->
+  <rect x="510" y="156" width="180" height="48" rx="10" fill="#132946" stroke="#2563EB" stroke-width="1.2"/>
+  <circle cx="534" cy="180" r="10" fill="#2563EB" fill-opacity="0.25"/>
+  <circle cx="534" cy="180" r="4" fill="#60A5FA"/>
+  <rect x="554" y="172" width="96" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="554" y="186" width="64" height="6" rx="3" fill="#64748B"/>
+
+  <line x1="600" y1="204" x2="600" y2="226" stroke="#3B82F6" stroke-width="2"/>
+
+  <!-- Node 2 -->
+  <rect x="510" y="226" width="180" height="48" rx="10" fill="#132946" stroke="#F59E0B" stroke-width="1.2"/>
+  <circle cx="534" cy="250" r="10" fill="#F59E0B" fill-opacity="0.22"/>
+  <circle cx="534" cy="250" r="4" fill="#FBBF24"/>
+  <rect x="554" y="242" width="108" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="554" y="256" width="76" height="6" rx="3" fill="#64748B"/>
+
+  <line x1="600" y1="274" x2="600" y2="296" stroke="#10B981" stroke-width="2"/>
+
+  <!-- Node 3 -->
+  <rect x="510" y="296" width="180" height="48" rx="10" fill="#132946" stroke="#10B981" stroke-width="1.2"/>
+  <circle cx="534" cy="320" r="10" fill="#10B981" fill-opacity="0.22"/>
+  <circle cx="534" cy="320" r="4" fill="#34D399"/>
+  <rect x="554" y="312" width="92" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="554" y="326" width="84" height="6" rx="3" fill="#64748B"/>
+
+  <!-- Bottom Left KPI Cards -->
+  <rect x="90" y="306" width="182" height="72" rx="12" fill="#091628" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="110" y="324" width="62" height="8" rx="4" fill="#64748B"/>
+  <rect x="110" y="344" width="110" height="16" rx="6" fill="#2563EB"/>
+
+  <rect x="288" y="306" width="182" height="72" rx="12" fill="#091628" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect x="308" y="324" width="70" height="8" rx="4" fill="#64748B"/>
+  <rect x="308" y="344" width="94" height="16" rx="6" fill="#10B981"/>
+</svg>

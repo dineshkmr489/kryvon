@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none" role="img" aria-label="ZERO-DEFECT DISPATCH BARCO">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091124"/>
+      <stop offset="100%" stop-color="#1A1B41"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <g stroke="#1E3A5F" stroke-width="1" opacity="0.38">
+    <path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960"/>
+    <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540"/>
+  </g>
+  <circle cx="480" cy="265" r="250" fill="url(#gl)"/>
+  
+        <g transform="translate(0,0)">
+          <rect x="130" y="128" width="210" height="270" rx="14" fill="#0D1F36" stroke="#38BDF8" stroke-width="2"/>
+          <rect x="158" y="160" width="110" height="12" rx="6" fill="#8B5CF6"/>
+          <rect x="158" y="188" width="150" height="8" rx="4" fill="#64748B"/>
+          <rect x="158" y="210" width="130" height="8" rx="4" fill="#475569"/>
+          <rect x="158" y="240" width="154" height="58" rx="8" fill="#071221" stroke="#F59E0B" stroke-dasharray="5 4"/>
+          <line x1="142" y1="268" x2="328" y2="268" stroke="#F59E0B" stroke-width="2.5"/>
+          <path d="M355 262 H435" stroke="#38BDF8" stroke-width="3" stroke-dasharray="6 4"/>
+          <polygon points="435,254 452,262 435,270" fill="#38BDF8"/>
+          <rect x="466" y="148" width="356" height="230" rx="16" fill="#0D1F36" stroke="#8B5CF6" stroke-width="2"/>
+          <rect x="496" y="180" width="140" height="12" rx="6" fill="#E2E8F0"/>
+          <rect x="496" y="214" width="296" height="36" rx="8" fill="#132946" stroke="#38BDF8"/>
+          <rect x="496" y="264" width="296" height="36" rx="8" fill="#132946" stroke="#F59E0B"/>
+          <rect x="496" y="314" width="180" height="34" rx="8" fill="#8B5CF6"/>
+        </g>
+  <rect x="44" y="34" width="210" height="32" rx="16" fill="#071221" fill-opacity="0.82" stroke="#8B5CF6" stroke-width="1.2"/>
+  <text x="149" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#E2E8F0">AI &amp; Automation</text>
+  <rect x="760" y="34" width="156" height="32" rx="16" fill="#071221" fill-opacity="0.82" stroke="#334155" stroke-width="1.2"/>
+  <text x="838" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#F59E0B">BRIEFING #18</text>
+  <rect x="270" y="472" width="420" height="36" rx="18" fill="#071221" fill-opacity="0.86" stroke="#26456E" stroke-width="1.2"/>
+  <text x="480" y="495" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" letter-spacing="1.2" fill="#FFFFFF">ZERO-DEFECT DISPATCH BARCO</text>
+</svg>

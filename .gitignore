@@ -1,0 +1,11 @@
+# Rust backend build & runtime data
+backend/target/
+backend/data/
+Cargo.lock
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

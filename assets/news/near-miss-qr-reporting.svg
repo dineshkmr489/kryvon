@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none" role="img" aria-label="QR-CODE FLOOR POSTERS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121A12"/>
+      <stop offset="100%" stop-color="#1B2E1E"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <g stroke="#1E3A5F" stroke-width="1" opacity="0.38">
+    <path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960"/>
+    <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540"/>
+  </g>
+  <circle cx="508" cy="265" r="250" fill="url(#gl)"/>
+  
+        <rect x="165" y="108" width="630" height="314" rx="18" fill="#0B192C" stroke="#F59E0B" stroke-width="2"/>
+        <circle cx="305" cy="264" r="88" fill="#1B2E1E" stroke="#F59E0B" stroke-width="4"/>
+        <path d="M268 264 L294 290 L346 234" stroke="#10B981" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="436" y="160" width="305" height="44" rx="10" fill="#132946" stroke="#10B981"/>
+        <circle cx="464" cy="182" r="8" fill="#10B981"/>
+        <rect x="486" y="177" width="190" height="10" rx="5" fill="#E2E8F0"/>
+        <rect x="436" y="224" width="305" height="44" rx="10" fill="#132946" stroke="#F59E0B"/>
+        <circle cx="464" cy="246" r="8" fill="#F59E0B"/>
+        <rect x="486" y="241" width="215" height="10" rx="5" fill="#E2E8F0"/>
+        <rect x="436" y="288" width="305" height="44" rx="10" fill="#132946" stroke="#38BDF8"/>
+        <circle cx="464" cy="310" r="8" fill="#38BDF8"/>
+        <rect x="486" y="305" width="170" height="10" rx="5" fill="#CBD5E1"/>
+  <rect x="44" y="34" width="210" height="32" rx="16" fill="#071221" fill-opacity="0.82" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="149" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#E2E8F0">EHS &amp; Safety</text>
+  <rect x="760" y="34" width="156" height="32" rx="16" fill="#071221" fill-opacity="0.82" stroke="#334155" stroke-width="1.2"/>
+  <text x="838" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#38BDF8">BRIEFING #14</text>
+  <rect x="270" y="472" width="420" height="36" rx="18" fill="#071221" fill-opacity="0.86" stroke="#26456E" stroke-width="1.2"/>
+  <text x="480" y="495" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" letter-spacing="1.2" fill="#FFFFFF">QR-CODE FLOOR POSTERS</text>
+</svg>

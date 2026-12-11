@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none" role="img" aria-label="SMART SUB-METERING REVEALS">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061722"/>
+      <stop offset="100%" stop-color="#0E3446"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <g stroke="#1E3A5F" stroke-width="1" opacity="0.38">
+    <path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960"/>
+    <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540"/>
+  </g>
+  <circle cx="508" cy="281" r="250" fill="url(#gl)"/>
+  
+        <g stroke="#06B6D4" stroke-width="2.2" opacity="0.65">
+          <line x1="480" y1="264" x2="230" y2="165"/><line x1="480" y1="264" x2="730" y2="165"/>
+          <line x1="480" y1="264" x2="230" y2="365"/><line x1="480" y1="264" x2="730" y2="365"/>
+          <line x1="480" y1="264" x2="480" y2="120"/>
+        </g>
+        <circle cx="480" cy="264" r="64" fill="#0B192C" stroke="#06B6D4" stroke-width="4"/>
+        <circle cx="480" cy="264" r="24" fill="#FBBF24"/>
+        <rect x="160" y="132" width="140" height="66" rx="12" fill="#0B192C" stroke="#3B82F6" stroke-width="2"/>
+        <rect x="660" y="132" width="140" height="66" rx="12" fill="#0B192C" stroke="#FBBF24" stroke-width="2"/>
+        <rect x="160" y="332" width="140" height="66" rx="12" fill="#0B192C" stroke="#FBBF24" stroke-width="2"/>
+        <rect x="660" y="332" width="140" height="66" rx="12" fill="#0B192C" stroke="#3B82F6" stroke-width="2"/>
+        <circle cx="480" cy="120" r="22" fill="#0B192C" stroke="#3B82F6" stroke-width="3"/>
+  <rect x="44" y="34" width="210" height="32" rx="16" fill="#071221" fill-opacity="0.82" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="149" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#E2E8F0">Industrial IoT</text>
+  <rect x="760" y="34" width="156" height="32" rx="16" fill="#071221" fill-opacity="0.82" stroke="#334155" stroke-width="1.2"/>
+  <text x="838" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#FBBF24">BRIEFING #15</text>
+  <rect x="270" y="472" width="420" height="36" rx="18" fill="#071221" fill-opacity="0.86" stroke="#26456E" stroke-width="1.2"/>
+  <text x="480" y="495" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="14" font-weight="700" letter-spacing="1.2" fill="#FFFFFF">SMART SUB-METERING REVEALS</text>
+</svg>
